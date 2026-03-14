@@ -1,0 +1,133 @@
+/* ボックスサイズの計算を直感的（はみ出さないよう）にする */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #b0c4de, #4da3ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* 上寄せにしてスマホで見やすく */
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 20px;
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card {
+  background: white;
+  color: #333;
+  padding: 24px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* 単語の表示 */
+.word {
+  font-size: 32px;
+  text-align: center;
+  margin: 40px 0;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* 入力欄・セレクトボックス */
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0 16px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  font-size: 16px;
+  background: #f9f9f9;
+  transition: border 0.3s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #6c63ff;
+  background: #fff;
+}
+
+/* ボタン */
+button {
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  margin-top: 8px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: white;
+  color: #6c63ff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button.main {
+  background: #6c63ff;
+  color: white;
+}
+
+/* 戻るボタンやメニューのリンク */
+a {
+  display: block;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 1;
+}
+
+.card a {
+  background: #f3f4ff;
+  color: #6c63ff;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.card a:hover {
+  background: #e6e8ff;
+}
+
+/* 結果表示 */
+#result {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 15px;
+  min-height: 30px;
+}

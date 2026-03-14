@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>List</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* 削除ボタン用のスタイルを少し追加 */
+    .word-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      color: #333;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .del-btn {
+      background: #ff7675;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      width: auto;
+      margin: 0;
+      font-size: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<div class="app">
+  <h1>単語一覧</h1>
+
+  <div class="card">
+    <select id="deckSelect" onchange="showList()"></select>
+    <div id="list"></div>
+  </div>
+
+  <div class="card">
+    <h3>データの管理</h3>
+    <button onclick="exportCSV()" style="background: #4da3ff; color: white;">CSVとして保存</button>
+    <button onclick="document.getElementById('csvFile').click()" style="background: #2ecc71; color: white;">CSVから読み込み</button>
+    <input type="file" id="csvFile" style="display:none" accept=".csv" onchange="importCSV(this)">
+  </div>
+
+  <a href="index.html">戻る</a>
+</div>
+<script src="app.js"></script>
+<script>
+  loadDecks();
+  showList();
+</script>
+</body>
+</html>

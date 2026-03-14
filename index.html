@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WordPocket</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div class="app">
+  <h1>📚 WordPocket</h1>
+  
+  <div class="card">
+    <h3>学習設定</h3>
+    <label style="font-size: 14px; color: #666;">単語帳：</label>
+    <select id="deckSelect"></select>
+    
+    <label style="font-size: 14px; color: #666;">出題モード：</label>
+    <select id="studyModeSelect">
+      <option value="enjp">英語 → 日本語</option>
+      <option value="jpen">日本語 → 英語</option>
+    </select>
+
+    <button class="main" onclick="startStudy()">学習スタート</button>
+    
+    <button onclick="startReview()" style="margin-top: 15px; background: #ff7675; color: white;">
+      🔥 間違えた単語を復習
+    </button>
+  </div>
+
+  <div class="card">
+    <a href="decks.html">📁 単語帳を作る</a>
+    <a href="add.html">➕ 単語を追加する</a>
+    <a href="list.html">📄 単語一覧・データ管理</a>
+  </div>
+</div>
+<script src="app.js"></script>
+<script>loadDecks()</script>
+</body>
+</html>

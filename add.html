@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width">
+
+<title>Add</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>単語追加</h1>
+
+<input id="en" placeholder="English">
+
+<input id="jp" placeholder="日本語">
+
+<select id="deckSelect"></select>
+
+<button class="main" onclick="addWord()">追加</button>
+
+<a href="index.html">戻る</a>
+
+</div>
+
+<script src="app.js"></script>
+<script>loadDecks()</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Study</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div class="app">
+  <h1 id="studyTitle">学習中</h1>
+  
+  <p id="modeDisplay" style="text-align:center; font-size:12px; opacity:0.8;"></p>
+
+  <div class="word" id="question"></div>
+
+  <div id="studyControls">
+    <input id="answer" placeholder="答えを入力" autocomplete="off">
+    <button class="main" onclick="check()">答える</button>
+    <button onclick="next()" style="background: #f3f4ff; color: #6c63ff; margin-top:10px;">パス</button>
+  </div>
+
+  <div id="result"></div>
+  <a href="index.html">戻る</a>
+</div>
+<script src="app.js"></script>
+<script>initStudy()</script>
+</body>
+</html>
